@@ -50,7 +50,7 @@
         }
         button:hover {
             background-color: #0056b3;
-        }   
+        }
     </style>
 </head>
 <body>
@@ -113,10 +113,10 @@
             @error('password_confirmation')
                 <p style="color: red;">{{ $message }}</p>
             @enderror
-        </div>  
+        </div>
 
         <button type="submit">Register</button>
     </form>
-    <p>Already have an account? <a href="{{ route('login') }}">Login here</a></p>
+    <p>Already have an account? <a href="{{ route('login') }}">Login </a></p>
 </body>
 </html>
