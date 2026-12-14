@@ -53,7 +53,7 @@
 </head>
 <body>
     <main class="login-container">
-        
+
     <h1>Login</h1>
     <form method="POST" action="{{ route('login.store') }}">
         @csrf
@@ -72,7 +72,7 @@
             @enderror
         </div>
         <button type="submit">Login</button>
-    </form>     
-    <p>Don't have an account? <a href="{{ route('register') }}">Register here</a></p>
+    </form>
+    <p>create new account? <a href="{{ route('register') }}">Register here</a></p>
 </body>
 </html>
