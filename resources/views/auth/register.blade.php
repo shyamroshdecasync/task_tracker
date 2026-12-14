@@ -55,7 +55,7 @@
 </head>
 <body>
     <main class="register-container">
-    <h1>create an account</h1>
+    <h1>register new  account</h1>
     <form method="POST" action="{{ route('register.store') }}">
         @csrf
 
@@ -70,7 +70,7 @@
                 required
             >
             @error('name')
-                <p style="color: red;">{{ $message }}</p>
+                <p style="color: rgb(239, 162, 162);">{{ $message }}</p>
             @enderror
         </div>
 
